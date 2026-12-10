@@ -1,0 +1,6 @@
+{
+  "name": "AnomalyGuard",
+  "description": "Machine Learning-Based Anomalous Activity Detection in E-Commerce Using the Isolation Forest Algorithm",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
